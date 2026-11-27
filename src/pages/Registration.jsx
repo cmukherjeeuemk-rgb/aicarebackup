@@ -125,23 +125,61 @@ export default function Registration() {
           <a href="#" style={{ color: '#c53030', fontWeight: 'bold' }}>Learn More About WIE Discount →</a>
         </div>
 
-        {/* Payment Instructions */}
-        <div className="page-card">
-          <h2>Payment & Invoice Instructions</h2>
-          <h3>For Indian Authors:</h3>
-          <p>After registering via the portal, email your invoice (PDF) to <strong>aicare@uem.edu.in</strong>.</p>
-          <p><em>File Name Format: 123_Payment_Receipt.pdf (123 = CMT number).</em></p>
-          
-          <h3 style={{ marginTop: '1.5rem' }}>For Foreign Authors (Bank Transfer):</h3>
-          <ul className="page-list" style={{ fontSize: '0.9rem' }}>
-            <li><strong>Beneficiary:</strong> University of Engineering and Management, Kolkata</li>
-            <li><strong>Bank:</strong> Indian Overseas Bank, Sector - V, Salt Lake Branch</li>
-            <li><strong>A/c No:</strong> 164201000001924 (Savings)</li>
-            <li><strong>IFSC:</strong> IOBA0001642 | <strong>Swift:</strong> IOBAINBB893</li>
-          </ul>
-          <a href="#" className="page-btn" style={{ marginTop: '16px' }}>Register via Registration Link →</a>
-        </div>
-      </div>
-    </div>
-  );
+{/* Payment Instructions */}
+<div className="page-card">
+  <h2>PAYMENT & INVOICE INSTRUCTIONS</h2>
+
+  <h3>For Indian Authors:</h3>
+
+  <p>
+    All Indian authors are requested to use the following
+    link for payment of the conference registration fees:
+  </p>
+
+  <p>
+    
+    <div style={{ margin: '20px 0' }}>
+  <a
+    href="https://uem.edu.in/uem-kolkata/aicare-2027/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="payment-link"
+  >
+    <span>💳</span>
+    <span>Proceed to Registration Payment</span>
+    <span>↗</span>
+  </a>
+</div>
+  </p>
+
+  <h3 style={{ marginTop: '1.5rem' }}>
+    For Foreigners:
+  </h3>
+
+  <p>
+    Use the following details for the registration fee transfer:
+  </p>
+
+  <ul className="page-list" style={{ fontSize: '0.95rem' }}>
+    <li>
+      <strong>Account Name:</strong> IEM Consultancy Services
+    </li>
+    <li>
+      <strong>Account Number:</strong> 164201000006156
+    </li>
+    <li>
+      <strong>Transfer SWIFT Code:</strong> IOBAINB0893
+    </li>
+    <li>
+      <strong>Bank:</strong> Indian Overseas Bank
+    </li>
+    <li>
+      <strong>Location:</strong> Kolkata - 700091
+    </li>
+  </ul>
+
+</div>
+</div>
+</div>
+);
 }

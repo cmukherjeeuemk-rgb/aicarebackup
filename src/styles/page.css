@@ -630,3 +630,29 @@
   .step-item { padding: 18px 20px; }
 }
 
+
+.payment-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 14px 24px;
+  background: linear-gradient(135deg, #0756a5, #087fcb);
+  color: #fff !important;
+  text-decoration: none !important;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 86, 165, 0.22);
+  transition: all 0.3s ease;
+}
+
+.payment-link:hover {
+  background: linear-gradient(135deg, #063e7c, #0566a8);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 86, 165, 0.3);
+}
+
+.payment-link span:last-child {
+  font-size: 19px;
+}

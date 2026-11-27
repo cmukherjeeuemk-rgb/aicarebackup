@@ -1,12 +1,20 @@
 import '../styles/page.css';
 
 const dates = [
-  { 
-    label: 'Full Paper Submission Deadline',        
-    originalDate: 'October 15, 2026',
-    date: 'November 30, 2026',  
-    status: 'upcoming' 
-  },
+  {
+  label: 'Full Paper Submission Deadline',
+  originalDate: 'October 15, 2026',
+  date: (
+    <>
+      November 30, 2026 (
+      <span style={{ color: '#dc2626', fontWeight: 'bold' }}>
+        Hard Deadline
+      </span>
+      )
+    </>
+  ),
+  status: 'upcoming'
+},
   { label: 'Final Notification of Acceptance', date: 'January 30, 2027',  status: 'upcoming' },
   { label: 'Registration Deadline',            date: 'February 10, 2027',  status: 'upcoming' },
   { label: 'Camera-Ready Submission',          date: 'February 28, 2027',  status: 'upcoming' },
